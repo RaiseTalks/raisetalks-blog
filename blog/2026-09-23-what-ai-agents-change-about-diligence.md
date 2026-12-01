@@ -131,6 +131,7 @@ Less than you would expect. Agent leverage is largest for solo investors and mic
 
 ## Read next
 
+- [How investors run AI-driven due diligence in 2026](/blog/ai-due-diligence-startup-investors)
 - [You cannot compare two startups today](/blog/you-cannot-compare-two-startups)
 - [AI in fundraising: the 2026 market map](/blog/ai-in-fundraising-2026-market-map)
 - [Why diligence takes longer than it did in 2021](/blog/why-diligence-takes-longer-than-2021)

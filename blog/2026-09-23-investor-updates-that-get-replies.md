@@ -1,15 +1,14 @@
 ---
 title: "Investor Updates That Get Replies: Tiered Reporting for Pre-Seed and Seed"
-title_meta: "Investor Update Template: Updates That Get Replies"
+title_meta: "How to Write Investor Updates That Get Replies"
 description: "The monthly investor update that works: a seven-block structure, tiered reporting, the ask that gets answered, and the mistakes that kill replies."
 slug: investor-updates-that-get-replies
 date: 2026-09-23T08:09:00Z
 authors: [dariiava]
 tags: [investor-relations, fundraising, investor-playbook, seed-funding]
 keywords:
-  - investor update template
-  - monthly investor update
   - how to write investor updates
+  - monthly investor update
   - startup investor reporting
   - investor newsletter startup
 image: /img/blog/investor-updates-that-get-replies/og-1200x630.png
@@ -42,6 +41,8 @@ Founders who go quiet for nine months and then send a deck are asking for a deci
 It also converts passes. A "too early for us" investor who receives your updates and watches you hit the milestone you named is the warmest lead you will ever have. This is why the pipeline treats passes as a nurture segment rather than a dead list, as covered in [run your raise as a pipeline](/blog/run-your-raise-as-a-pipeline-10-stages).
 
 ## The seven-block structure
+
+The copy-paste version, with four worked examples, is in [the investor update email template](/blog/investor-update-email-template).
 
 **1. The headline number.** One line at the very top. "MRR $18,400, up 14% month over month." If revenue is not the number, pick the one that is and stay with it - changing your headline metric between updates is read, correctly, as hiding something.
 
@@ -134,6 +135,7 @@ Always. Investors who learn about problems late stop trusting the good news too,
 
 ## Read next
 
+- [Investor update email template, with four worked examples](/blog/investor-update-email-template)
 - [Run your raise as a pipeline](/blog/run-your-raise-as-a-pipeline-10-stages)
 - [The investor Q&A: answer the same 40 questions once](/blog/investor-qa-answer-40-questions-once)
 - [Warm intros are a filter you did not choose](/blog/warm-intros-are-a-filter-you-did-not-choose)
@@ -141,6 +143,6 @@ Always. Investors who learn about problems late stop trusting the good news too,
 
 ---
 
-RaiseTalks drafts your update from your data room in both tiers at once, schedules the send, and shows you link clicks and in-app reads. [Start your 30-day trial](https://app.raisetalks.com/sign-up).
+RaiseTalks drafts your monthly update from your data room, reminds you before month-end, and shows you opens, link clicks and in-app reads. [Start your 30-day trial](https://app.raisetalks.com/sign-up).
 
 Founders can connect RaiseTalks to Claude or ChatGPT at `https://mcp.raisetalks.com/` to build and update their data room from the chat.

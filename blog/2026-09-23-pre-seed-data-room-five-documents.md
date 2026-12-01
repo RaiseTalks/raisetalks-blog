@@ -147,6 +147,7 @@ A focused day for these five documents, if your paperwork exists. If it takes lo
 
 ## Read next
 
+- [Pre-seed vs seed data room: what changes, line by line](/blog/pre-seed-vs-seed-data-room)
 - [The startup data room, field by field](/blog/startup-data-room-field-by-field-2026)
 - [Data room red flags: the 11 gaps that stall due diligence](/blog/data-room-red-flags-gaps-stall-diligence)
 - [Data room access tiers: what to share at first contact vs due diligence](/blog/data-room-access-tiers-what-to-share)

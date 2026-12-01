@@ -135,6 +135,7 @@ For most companies, under a week of focused writing. The gap is almost always do
 
 ## Read next
 
+- [How to get your readiness score before investors do](/blog/get-readiness-score-before-investors)
 - [Team, product, market, deal: the four dimensions of a fundable company](/blog/team-product-market-deal-four-dimensions)
 - [The readiness gap: nine things founders miss between interested and term sheet](/blog/readiness-gap-interested-to-term-sheet)
 - [Why your deck scores worse than your data room](/blog/why-your-deck-scores-worse-than-data-room)
