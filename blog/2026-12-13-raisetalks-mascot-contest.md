@@ -32,14 +32,6 @@ Entries close on Thursday 14 January 2027, and the winner is announced on Thursd
 
 ---
 
-## Why a fundraising product is getting a mascot
-
-I have spent 17 years in investment and reviewed more than 10,000 pitch decks. The part nobody warns founders about is how lonely a raise is. Most passes arrive without a reason, and many arrive as silence.
-
-RaiseTalks was built to tell founders the truth earlier. The Pre-Score rates a company from 1 to 5 on Team, Product, Market and Deal, and it points at the exact gap before an investor finds it. That is useful, and it is not always pleasant to read the night before a partner meeting.
-
-A mascot is how we make that moment human. The score stays the score. But hard news lands better from a character who is clearly on your side of the table.
-
 ## What RaiseTalks is, for designers who have never raised a round
 
 RaiseTalks is the fundraising workspace where founders turn a pitch deck into a structured, scored data room and run their raise, and where investors run diligence. A data room is the organised record of a company that investors read before they write a cheque. Ours has 143 fields, and a founder gets one from a deck in under a minute.
