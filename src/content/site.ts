@@ -64,6 +64,7 @@ export const footer = {
         { label: "Investors", href: "/investors" },
         { label: "Careers", href: "https://www.linkedin.com/company/raisetalks/jobs/", external: true },
         { label: "Pitch Competitions", href: "/pitch-competitions" },
+        { label: "Mascot Contest", href: "/mascot-contest" },
         { label: "Feature Requests", href: "/feature-request" },
         { label: "Pricing", href: "/pricing" },
         { label: "Media Toolkit", href: `${APP}/brand`, external: true },

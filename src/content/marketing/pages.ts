@@ -18,6 +18,8 @@ export const pages = {
   terms: { path: "/terms-of-service", title: "Terms of Service", description: "The terms that govern your use of RaiseTalks." },
   refund: { path: "/refund-policy", title: "Refund Policy", description: "Transparent refund terms for RaiseTalks subscriptions." },
   trust: { path: "/trust", title: "Trust Center", description: "How RaiseTalks protects founder and investor data: EU data storage, data room access controls, AI transparency and our EU AI Act assessment." },
+  mascotContest: { path: "/mascot-contest", title: "Mascot Contest: $1,000 in Prizes and a Contract", description: "Design the official mascot of the RaiseTalks app: a $1,000 prize pool, a paid contract for the winner and a public vote. Entries close on 14 January 2027." },
+  mascotContestRules: { path: "/mascot-contest/rules", title: "Mascot Contest: Official Rules, Voting, Prizes", description: "Official rules of the RaiseTalks Mascot Contest: who can enter, what to submit, how voting works, how the jury picks the winner, the prizes and your rights." },
 } satisfies Record<string, PageMeta>;
 
 export type PageKey = keyof typeof pages;

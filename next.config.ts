@@ -10,7 +10,11 @@ const nextConfig: NextConfig = {
     // Serve /images/** exactly as supplied (designer decision: no re-compression, no /_next/image)
     unoptimized: true,
     // YouTube thumbnails (Startups video poster): https://i.ytimg.com/vi/<id>/maxresdefault.jpg
-    remotePatterns: [{ protocol: "https", hostname: "i.ytimg.com", pathname: "/vi/**" }],
+    // Mascot Contest gallery artwork (Supabase Storage, public bucket `mascot-contest`)
+    remotePatterns: [
+      { protocol: "https", hostname: "i.ytimg.com", pathname: "/vi/**" },
+      { protocol: "https", hostname: "uiqckdqxyooylnxatidh.supabase.co", pathname: "/storage/v1/object/public/mascot-contest/**" },
+    ],
   },
 };
 

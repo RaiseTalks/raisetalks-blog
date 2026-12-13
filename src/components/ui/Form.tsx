@@ -123,6 +123,31 @@ export function Select({ label, hint, error, options, id, className, ...rest }: 
   );
 }
 
+type FileInputProps = Omit<ComponentProps<"input">, "type" | "size"> & { label?: string; hint?: string; error?: string };
+
+/** File picker in the Input style: the browser's own "choose file" button, restyled (Mascot Contest artwork).
+ * read-only:bg-page for the same reason as Select: browsers match a file input as :read-only. */
+export function FileInput({ label, hint, error, id, className, ...rest }: FileInputProps) {
+  const auto = useId();
+  const fid = id ?? auto;
+  return (
+    <FieldShell id={fid} label={label} hint={hint} error={error}>
+      <input
+        id={fid}
+        type="file"
+        aria-invalid={error ? true : undefined}
+        aria-describedby={error || hint ? `${fid}-msg` : undefined}
+        className={cn(
+          fieldBase, "cursor-pointer p-1.5 read-only:bg-page",
+          "file:mr-3 file:cursor-pointer file:rounded-xs file:border-0 file:bg-card file:px-3 file:py-2 file:text-body file:text-subheadline",
+          error ? "border-danger" : "border-border-1", className,
+        )}
+        {...rest}
+      />
+    </FieldShell>
+  );
+}
+
 type ToggleProps = Omit<ComponentProps<"input">, "type"> & { label: ReactNode };
 
 /** Figma Checkbox 3881:729 */

@@ -30,3 +30,4 @@ export { GoalCard, Manifesto, Toward, ValuesGrid } from "./AboutSections";
 export { PhotoRows } from "./AboutPhotos";
 export { PricingPlans } from "./PricingPlans";
 export { ChipSection, PhotoStrip, TestimonialCards } from "./DecoderSections";
+export { MascotEnter, MascotGallerySection, MascotHeroFacts, MascotPrizes, MascotSelection } from "./MascotSections";

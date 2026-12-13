@@ -17,6 +17,7 @@ const PAGES: [string, string, string][] = [
   ["Pricing", "/pricing/", "Plans and the 30-day trial."],
   ["Support", "/support/", "Video guide, how-tos, answers on trials, billing and your data, and email help from the team."],
   ["Trust Center", "/trust/", "Security controls, AI transparency and the EU AI Act assessment."],
+  ["Mascot Contest", "/mascot-contest/", "Design contest for the official mascot of the RaiseTalks app: the brief, prizes, official rules, entries and the public vote. The winner is announced on 28 January 2027."],
   ["Blog", "/blog/", "How investors evaluate early-stage startups: data rooms, diligence, benchmarks and dealflow."],
 ];
 

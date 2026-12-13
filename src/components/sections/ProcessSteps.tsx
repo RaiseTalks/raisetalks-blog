@@ -17,7 +17,10 @@ export type ProcessStep = { title: string; lead?: string; strong?: string; leadE
  * the page rails (Figma rail colour #258BFF); yellow lines between the numbers (Figma 1500:869); cards get the
  * Figma 4px dark-blue bottom edge (Drop 15); below laptop the steps are a drag slider.
  * Pitch "The Process" uses the same frame with 4 simple steps (4 columns on laptop, Drop 21).
+ * Mascot Contest "How to enter": 5 simple steps, 5 columns on laptop.
  */
+const laptopColumns = (count: number) => (count === 5 ? "laptop:grid-cols-5" : count === 4 ? "laptop:grid-cols-4" : "laptop:grid-cols-3");
+
 export function ProcessSteps({
   heading, sub, steps, image, align = "center", variant = "detailed", framed = false, sliderLabel,
 }: {
@@ -62,7 +65,7 @@ export function ProcessSteps({
         {image && <ArtFill art={image} sizes="100vw" className="-z-10 object-cover" />}
         <Band tone="page" className="bg-transparent" innerClassName="!border-glass-on-brand flex flex-col gap-10 laptop:gap-14">
           {intro}
-          <RevealGroup className={cn("grid gap-8 tablet:gap-6", steps.length === 4 ? "tablet:grid-cols-2 laptop:grid-cols-4" : "laptop:grid-cols-3")}>
+          <RevealGroup className={cn("grid gap-8 tablet:gap-6", steps.length === 4 && "tablet:grid-cols-2", laptopColumns(steps.length))}>
             {steps.map(step)}
           </RevealGroup>
         </Band>
@@ -79,7 +82,7 @@ export function ProcessSteps({
               at band padding + card padding (mobile 8 + 20 = 28px, tablet 32 + 24 = 56px), not at the band padding */}
           <DragScroll label={sliderLabel} className="-mx-2 px-7 scroll-px-7 tablet:-mx-8 tablet:px-14 tablet:scroll-px-14 laptop:mx-0 laptop:cursor-auto laptop:overflow-visible laptop:px-0">
             <RevealGroup
-              className={cn("flex gap-4 after:block after:w-0.5 after:shrink-0 tablet:gap-6 tablet:after:w-2 laptop:grid laptop:after:hidden", steps.length === 4 ? "laptop:grid-cols-4" : "laptop:grid-cols-3")}
+              className={cn("flex gap-4 after:block after:w-0.5 after:shrink-0 tablet:gap-6 tablet:after:w-2 laptop:grid laptop:after:hidden", laptopColumns(steps.length))}
               itemClassName="w-[85%] shrink-0 snap-start tablet:w-[55%] laptop:w-auto"
             >
               {steps.map(step)}
