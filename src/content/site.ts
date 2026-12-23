@@ -11,6 +11,15 @@ export type NavLink = { label: string; href: string; external?: boolean };
 const APP = "https://app.raisetalks.com";
 const DEMO = "https://calendly.com/iamdariiava/30min";
 
+/**
+ * Holiday look (Dec 2026, approved by DD): blue Father Frost hat on the wordmark, light strings in the announcement
+ * bar, light-wrapped 3D logo in the footer. Switches itself off on FESTIVE_UNTIL: the deploy workflow rebuilds every
+ * weekday at 05:00 UTC, so the first build on that day restores the normal site. Same build-date rule as the blog
+ * (BLOG_BUILD_DATE=YYYY-MM-DD previews a given day).
+ */
+const FESTIVE_UNTIL = new Date("2027-01-14T00:00:00Z");
+const BUILD_DATE = process.env.BLOG_BUILD_DATE ? new Date(process.env.BLOG_BUILD_DATE) : new Date();
+
 export const site = {
   name: "RaiseTalks",
   title: "RaiseTalks — AI Fundraising Workspace",
@@ -20,6 +29,8 @@ export const site = {
   logo: { src: "/icons/logo-header.svg", width: 200, height: 16 }, // final designer file (B-06), viewBox 200x16
   /** No backend on this site. Login / sign-up live on app.raisetalks.com (separate platform). */
   features: { members: false },
+  /** Holiday look, on until FESTIVE_UNTIL (see above). */
+  festive: BUILD_DATE < FESTIVE_UNTIL,
   links: { app: APP, signIn: `${APP}/sign-in`, signUp: `${APP}/sign-up`, demo: DEMO },
   /**
    * The two MCP servers (story 065.04). Fixed on every deployment: there is no dev MCP host. The root serves

@@ -6,11 +6,18 @@ import { X } from "lucide-react";
 import { announcement } from "@/content/site";
 
 /** Yellow→red strip above the navbar (Figma 3257:1025). Dismiss hides it for this visit. */
-export function AnnouncementBar() {
+/** `festive` is passed in by SiteHeader (a server component), so it follows the build date, not the visitor's clock. */
+export function AnnouncementBar({ festive = false }: { festive?: boolean }) {
   const [open, setOpen] = useState(true);
   if (!open) return null;
   return (
-    <div className="relative flex min-h-[30px] items-center justify-center px-10 py-1.5 text-body text-on-brand" style={{ backgroundImage: "var(--gradient-announcement)" }}>
+    <div className={`relative flex items-center justify-center px-10 py-1.5 text-body text-on-brand ${festive ? "festive-bar" : "min-h-[30px]"}`} style={{ backgroundImage: "var(--gradient-announcement)" }}>
+      {festive && (
+        <div className="festive-bar-lights" aria-hidden="true">
+          <span className="festive-string festive-string-left" />
+          <span className="festive-string festive-string-right" />
+        </div>
+      )}
       {announcement.link ? (
         <p className="text-center">
           <a

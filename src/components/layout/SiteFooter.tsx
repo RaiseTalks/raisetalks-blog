@@ -4,6 +4,7 @@ import { footer, site, type NavLink } from "@/content/site";
 import { consent } from "@/content/consent";
 import { CookieSettingsButton } from "@/components/consent/CookieSettingsButton";
 import { NewsletterForm } from "./NewsletterForm";
+import { SantaHat } from "./Festive";
 
 function FooterLink({ link }: { link: NavLink }) {
   const cls =
@@ -47,7 +48,10 @@ export function SiteFooter() {
       {/* wordmark row — tablet/mobile only */}
       <div className={`border-b ${line} laptop:hidden`}>
         <div className={`${column} border-x ${line} flex justify-center px-2 py-8 tablet:justify-start tablet:px-8`}>
-          <Image src="/icons/logo-raisetalks-white.svg" alt={site.name} width={200} height={16} className="h-4 w-auto" />
+          <span className="relative">
+            {site.festive && <SantaHat />}
+            <Image src="/icons/logo-raisetalks-white.svg" alt={site.name} width={200} height={16} className="h-4 w-auto" />
+          </span>
         </div>
       </div>
 
@@ -55,7 +59,12 @@ export function SiteFooter() {
         <div className="grid grid-cols-1 gap-8 px-2 py-10 tablet:grid-cols-2 tablet:gap-x-8 tablet:gap-y-12 tablet:px-8 tablet:py-12 laptop:grid-cols-[auto_max-content_max-content_1fr] laptop:gap-0 desktop:grid-cols-[auto_1fr_1fr_2fr] laptop:p-0">
           <div className="hidden flex-col items-center justify-center gap-0 py-8 pl-8 laptop:flex desktop:p-12">
             {/* 2x (Oct 2026): 147 → 294px at laptop, 200 → 400px at desktop; the column sizes to the mark */}
-            <Image src="/images/shared/logo-footer.webp" alt={site.name} width={963} height={732} sizes="400px" className="h-auto w-[294px] desktop:w-[400px]" />
+            {site.festive ? (
+              // holiday version of the 3D mark: lights wrapped around the tile, a star on the triangle (Higgsfield, Dec 2026)
+              <Image src="/images/festive/logo-footer.webp" alt={site.name} width={960} height={705} sizes="400px" className="h-auto w-[294px] desktop:w-[400px]" />
+            ) : (
+              <Image src="/images/shared/logo-footer.webp" alt={site.name} width={963} height={732} sizes="400px" className="h-auto w-[294px] desktop:w-[400px]" />
+            )}
           </div>
           <div className="laptop:p-8"><Column title={company.title} links={company.links} /></div>
           <div className="laptop:p-8"><Column title={platform.title} links={platform.links} /></div>

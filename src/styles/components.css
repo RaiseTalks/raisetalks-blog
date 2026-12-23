@@ -319,3 +319,42 @@
 @media (width < 768px) {
   :where(h2, h3, h4, h5).text-h4:not(.font-semibold) { font-weight: 500; }
 }
+
+/* Festive season (src/components/layout/Festive.tsx, on while site.festive is true). */
+@layer components {
+  /* The "R" wears a blue Father Frost hat: the fur brim is centred on the letter and sits over its top,
+     the whole hat tipped to the left. Sizes follow the wordmark (12px tall on phones, 16px from tablet). */
+  .festive-hat {
+    position: absolute;
+    left: -3px;
+    top: -14px;
+    width: 20px;
+    height: auto;
+    transform: rotate(-22deg);
+    transform-origin: 37% 92%; /* the middle of the brim */
+    pointer-events: none;
+  }
+  @variant tablet { .festive-hat { left: -4px; top: -17px; width: 25px; } }
+
+  /* Announcement bar (orange gradient kept): a rendered light string (silver wire, glowing brand-colour bulbs)
+     either side of the text, laptop and up. Below laptop the text takes the full width, so the bar stays as it is. */
+  .festive-bar { min-height: 30px; }
+  .festive-bar-lights { display: none; position: absolute; inset: 0; pointer-events: none; }
+  /* One short string per side: five bulbs, fixed length on every screen, mirrored, so the lights frame the message
+     instead of filling the bar. The wire fades out at both ends, so it never stops abruptly. */
+  .festive-string {
+    position: absolute;
+    top: 4px;
+    height: 40px;
+    aspect-ratio: 800 / 171;
+    background: url("/images/festive/light-string-5.webp") center / contain no-repeat;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, black 7%, black 93%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0, black 7%, black 93%, transparent 100%);
+  }
+  .festive-string-left { left: 40px; }
+  .festive-string-right { right: 64px; transform: scaleX(-1); }
+  @variant laptop {
+    .festive-bar { min-height: 48px; }
+    .festive-bar-lights { display: block; }
+  }
+}

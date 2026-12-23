@@ -3,6 +3,7 @@ import Link from "next/link";
 import { nav, site } from "@/content/site";
 import { Button } from "@/components/ui/Button";
 import { AnnouncementBar } from "./AnnouncementBar";
+import { SantaHat } from "./Festive";
 import { HeaderShell } from "./HeaderShell";
 import { MobileMenu } from "./MobileMenu";
 import { NavLinks } from "./NavLinks";
@@ -15,11 +16,12 @@ import { NavLinks } from "./NavLinks";
 export function SiteHeader() {
   return (
     <>
-      <AnnouncementBar />
+      <AnnouncementBar festive={site.festive} />
       <HeaderShell>
         <div className="site-nav-bar">
           <div className="site-nav-inner">
-            <Link href="/" className="shrink-0" aria-label={`${site.name} home`}>
+            <Link href="/" className="relative shrink-0" aria-label={`${site.name} home`}>
+              {site.festive && <SantaHat />}
               <Image src={site.logo.src} alt={site.name} width={site.logo.width} height={site.logo.height} priority className="h-3 w-auto tablet:h-4" />
             </Link>
             <NavLinks links={nav.public} />
